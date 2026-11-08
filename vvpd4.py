@@ -51,7 +51,7 @@ def create_array(): # Функция для создания массива
         print("Неверный выбор.")
 
 
-def view_array():
+def view_array(): # Функция для показа массива
     if not array:
         print("Массив пуст. Сначала создайте его.")
         return
