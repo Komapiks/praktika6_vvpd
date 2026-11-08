@@ -1,3 +1,5 @@
+# Лабораторная работа №4
+
 import random
 
 # Переменные для хранения массива
@@ -6,7 +8,7 @@ rows = 0
 cols = 0
 
 
-def input_size():
+def input_size(): # Функция для ввода размеров
     global rows, cols
     print("\nВвод размера массива")
     try:
@@ -17,7 +19,7 @@ def input_size():
         print("Ошибка, введите целое число.")
 
 
-def create_array():
+def create_array(): # Функция для создания массива
     global array, rows, cols
     if rows == 0 or cols == 0:
         print("Сначала задайте размер массива.")
@@ -49,7 +51,7 @@ def create_array():
         print("Неверный выбор.")
 
 
-def view_array():
+def view_array(): # Функция для показа массива
     if not array:
         print("Массив пуст. Сначала создайте его.")
         return
@@ -60,7 +62,7 @@ def view_array():
 # Функции
 
 
-def task_1():
+def task_1(): #
     # 1. В двумерном массиве заменить все элементы меньше 10, число 42.
     if not array:
         print("Массив пуст.")
@@ -183,5 +185,6 @@ def main():
             print("Неверный ввод, попробуйте снова.")
 
 
+# Точка входа
 if __name__ == "__main__":
     main()
