@@ -8,7 +8,7 @@ rows = 0
 cols = 0
 
 
-def input_size():
+def input_size(): # Функция для ввода размеров
     global rows, cols
     print("\nВвод размера массива")
     try:
