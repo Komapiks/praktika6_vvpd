@@ -68,7 +68,7 @@ def task_1(): #
         print("Массив пуст.")
         return
     for i in range(rows):
-        for j in range(clos):
+        for j in range(cols):
             if array[i][j] < 10:
                 array[i][j] = 42
     print("Все элементы меньше 10 заменены на 42. Выберите пункт 3 - чтобы увидеть результат.")
@@ -81,7 +81,7 @@ def task_15():
         return
     last_row = array[-1]
     for i in range(rows - 1):
-        for j in range(cols)
+        for j in range(cols):
             array[i][j] -= last_row[j]
     print("Последняя строка вычтена из остальных. Выберите пункт 3 - чтобы увидеть результат.")
 
@@ -97,7 +97,7 @@ def task_16():
         if 10 in array[i]:
             print(f"Строка {i + 1}")
             found = True
-    if not found
+    if not found:
         print("Нет таких строк.")
 
 
