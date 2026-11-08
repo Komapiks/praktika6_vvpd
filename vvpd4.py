@@ -79,7 +79,7 @@ def task_15():
     if not array or rows < 2:
         print("Для этой функции нужно минимум 2 строки в массиве.")
         return
-    last row = array[-1]
+    last_row = array[-1]
     for i in range(rows - 1):
         for j in range(cols)
             array[i][j] -= last_row[j]
@@ -116,7 +116,7 @@ def task_21():
     print(f'Столбец с наибольшей суммой - это столбец {best_col_index + 1} (сумма = {max_sum}). ')
 
 
-def tast_30():
+def task_30():
     # 30. Сделать функцию, меняющую местами элементы матрицы симметрично побочной диагонали.
     if not array:
         print("Массив пуст.")
