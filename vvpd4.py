@@ -19,7 +19,7 @@ def input_size(): # Функция для ввода размеров
         print("Ошибка, введите целое число.")
 
 
-def create_array():
+def create_array(): # Функция для создания массива
     global array, rows, cols
     if rows == 0 or cols == 0:
         print("Сначала задайте размер массива.")
