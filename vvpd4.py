@@ -15,6 +15,35 @@ def input_size():
     except ValueError:
         print("Ошибка, введите целое число.")
 
+def create_array():
+    global array, rows, cols
+    if rows == 0 or cols == 0:
+        print("Сначала задайте размер массива.")
+        return
+
+    print("\n Создание массива.")
+    print("1. В ручную.")
+    print("2. Автоматически.")
+    print("3. Назад.")
+
+    if choise == "1":
+        array = []
+        print("Введите элементы массива:")
+        for i in range(rows):
+            row = []
+            for j in range(cols):
+                val = int(input(f'Элемент [{i}][{j}]: '))
+                row.append(val)
+            array.append(row)
+        print("Массив успешно создан вручную.")
+    elif choise == '2':
+        array = [[random.randint(0,100) for _ in range(cols)] for _ in range(rows)]
+        print("Массив успешно создан автоматически.")
+    elif choise == '3':
+        return
+    else:
+        print("Неверный выбор.")
+        
 # Главное меню
 def main():
     while True:
