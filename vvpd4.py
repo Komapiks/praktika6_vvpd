@@ -177,7 +177,7 @@ def main():
         elif choice == '3':
             view_array()
         elif choice == '4':
-            print("Функция разрабатывается...")
+            function_menu()
         elif choice == '5':
             print("Выход из программы...")
             break
