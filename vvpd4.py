@@ -68,7 +68,7 @@ def task_1(): #
         print("Массив пуст.")
         return
     for i in range(rows):
-        for j in range(clos):
+        for j in range(cols):
             if array[i][j] < 10:
                 array[i][j] = 42
     print("Все элементы меньше 10 заменены на 42. Выберите пункт 3 - чтобы увидеть результат.")
@@ -79,9 +79,9 @@ def task_15():
     if not array or rows < 2:
         print("Для этой функции нужно минимум 2 строки в массиве.")
         return
-    last row = array[-1]
+    last_row = array[-1]
     for i in range(rows - 1):
-        for j in range(cols)
+        for j in range(cols):
             array[i][j] -= last_row[j]
     print("Последняя строка вычтена из остальных. Выберите пункт 3 - чтобы увидеть результат.")
 
@@ -97,7 +97,7 @@ def task_16():
         if 10 in array[i]:
             print(f"Строка {i + 1}")
             found = True
-    if not found
+    if not found:
         print("Нет таких строк.")
 
 
@@ -116,7 +116,7 @@ def task_21():
     print(f'Столбец с наибольшей суммой - это столбец {best_col_index + 1} (сумма = {max_sum}). ')
 
 
-def tast_30():
+def task_30():
     # 30. Сделать функцию, меняющую местами элементы матрицы симметрично побочной диагонали.
     if not array:
         print("Массив пуст.")
@@ -127,7 +127,7 @@ def tast_30():
     for i in range(rows):
         for j in range(cols - 1 - i):
             array[i][j], array[cols - 1 - j][rows - 1 - i] = array[cols - 1 - j][rows - 1 - i], array[i][j]
-            print("Элементы симметрично побочной диагонали поменялись местами.")
+        print("Элементы симметрично побочной диагонали поменялись местами.")
 
 
 def function_menu():
