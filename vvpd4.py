@@ -127,7 +127,7 @@ def task_30():
     for i in range(rows):
         for j in range(cols - 1 - i):
             array[i][j], array[cols - 1 - j][rows - 1 - i] = array[cols - 1 - j][rows - 1 - i], array[i][j]
-        print("Элементы симметрично побочной диагонали поменялись местами.")
+    print("Элементы симметрично побочной диагонали поменялись местами.")
 
 
 def function_menu():
