@@ -77,7 +77,8 @@ def replace_small():
         for j in range(cols):
             if array[i][j] < 10:
                 array[i][j] = 42
-    print("Все элементы меньше 10 заменены на 42. Выберите пункт 3 - чтобы увидеть результат.")
+    print("Все элементы меньше 10 заменены на 42.")
+    view_array()
 
 
 def subtract_last_row():
@@ -88,7 +89,8 @@ def subtract_last_row():
     for i in range(rows - 1):
         for j in range(cols):
             array[i][j] -= last_row[j]
-    print("Последняя строка вычтена из остальных. Выберите пункт 3 - чтобы увидеть результат.")
+    print("Последняя строка вычтена из остальных.")
+    view_array()
 
 
 def find_tens():
@@ -131,6 +133,7 @@ def reflect_matrix():
         for j in range(cols - 1 - i):
             array[i][j], array[cols - 1 - j][rows - 1 - i] = array[cols - 1 - j][rows - 1 - i], array[i][j]
     print("Элементы симметрично побочной диагонали поменялись местами.")
+    view_array()
 
 
 def function_menu():
