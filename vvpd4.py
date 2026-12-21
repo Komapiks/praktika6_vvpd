@@ -5,15 +5,26 @@ rows = 0
 cols = 0
 
 
+def read_number(prompt, minimum=None):
+    while True:
+        try:
+            number = int(input(prompt))
+        except ValueError:
+            print("Введите целое число.")
+            continue
+        if minimum is None or number >= minimum:
+            return number
+        print("Размер должен быть больше нуля.")
+
+
 def input_size():
-    global rows, cols
-    print("\nВвод размера массива")
-    try:
-        rows = int(input("Введите количество строк: "))
-        cols = int(input("Введите количество столбцов: "))
-        print(f'Размер массива установлен: {rows} строк, {cols} столбцов.')
-    except ValueError:
-        print("Ошибка, введите целое число.")
+    global rows, cols, array
+    new_rows = read_number("Введите количество строк: ", 1)
+    new_cols = read_number("Введите количество столбцов: ", 1)
+    if (new_rows, new_cols) != (rows, cols):
+        array = []
+        rows, cols = new_rows, new_cols
+    print(f"Размер массива: {rows} x {cols}")
 
 
 def create_array():
@@ -35,7 +46,7 @@ def create_array():
         for i in range(rows):
             row = []
             for j in range(cols):
-                val = int(input(f'Элемент [{i}][{j}]: '))
+                val = read_number(f'Элемент [{i}][{j}]: ')
                 row.append(val)
             array.append(row)
         print("Массив успешно создан вручную.")
