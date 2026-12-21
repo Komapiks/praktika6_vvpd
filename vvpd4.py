@@ -1,14 +1,11 @@
-# Лабораторная работа №4
-
 import random
 
-# Переменные для хранения массива
 array = []
 rows = 0
 cols = 0
 
 
-def input_size(): # Функция для ввода размеров
+def input_size():
     global rows, cols
     print("\nВвод размера массива")
     try:
@@ -19,14 +16,14 @@ def input_size(): # Функция для ввода размеров
         print("Ошибка, введите целое число.")
 
 
-def create_array(): # Функция для создания массива
-    global array, rows, cols
+def create_array():
+    global array
     if rows == 0 or cols == 0:
         print("Сначала задайте размер массива.")
         return
 
     print("\n Создание массива.")
-    print("1. В ручную.")
+    print("1. Вручную.")
     print("2. Автоматически.")
     print("3. Назад.")
 
@@ -51,7 +48,7 @@ def create_array(): # Функция для создания массива
         print("Неверный выбор.")
 
 
-def view_array(): # Функция для показа массива
+def view_array():
     if not array:
         print("Массив пуст. Сначала создайте его.")
         return
@@ -59,11 +56,9 @@ def view_array(): # Функция для показа массива
     for row in array:
         print(" ".join(f"{x:4}" for x in row))
 
-# Функции
 
 
-def task_1(): #
-    # 1. В двумерном массиве заменить все элементы меньше 10, число 42.
+def replace_small():
     if not array:
         print("Массив пуст.")
         return
@@ -74,8 +69,7 @@ def task_1(): #
     print("Все элементы меньше 10 заменены на 42. Выберите пункт 3 - чтобы увидеть результат.")
 
 
-def task_15():
-    # 15. Требуется преобразовать матрицу: поэлементно вычесть последнюю строку из всех строк, кроме последней.
+def subtract_last_row():
     if not array or rows < 2:
         print("Для этой функции нужно минимум 2 строки в массиве.")
         return
@@ -86,22 +80,21 @@ def task_15():
     print("Последняя строка вычтена из остальных. Выберите пункт 3 - чтобы увидеть результат.")
 
 
-def task_16():
-    # 16. Вывести номера тех строк массива, в которых есть хотя бы один элемент, равный 10.
+def find_tens():
     if not array:
         print("Массив пуст.")
         return
     found = False
     print("Строки, содержащие число 10 (нумерация с 1): ")
-    for i in range(rows):
-        if 10 in array[i]:
-            print(f"Строка {i + 1}")
+    for number, row in enumerate(array, 1):
+        if 10 in row:
+            print(f"Строка {number}")
             found = True
     if not found:
         print("Нет таких строк.")
 
 
-def task_21():
+def best_column():
     if not array:
         print("Массив пуст.")
         return
@@ -116,8 +109,7 @@ def task_21():
     print(f'Столбец с наибольшей суммой - это столбец {best_col_index + 1} (сумма = {max_sum}). ')
 
 
-def task_30():
-    # 30. Сделать функцию, меняющую местами элементы матрицы симметрично побочной диагонали.
+def reflect_matrix():
     if not array:
         print("Массив пуст.")
         return
@@ -143,22 +135,21 @@ def function_menu():
         choice = input("Выберите функцию: ")
 
         if choice == '1':
-            task_1()
+            replace_small()
         elif choice == '2':
-            task_15()
+            subtract_last_row()
         elif choice == '3':
-            task_16()
+            find_tens()
         elif choice == '4':
-            task_21()
+            best_column()
         elif choice == '5':
-            task_30()
+            reflect_matrix()
         elif choice == '0':
             break
         else:
             print("Неверный ввод.")
 
 
-# Главное меню
 def main():
     while True:
         print("\n--- ГЛАВНОЕ МЕНЮ ---")
@@ -185,6 +176,5 @@ def main():
             print("Неверный ввод, попробуйте снова.")
 
 
-# Точка входа
 if __name__ == "__main__":
     main()
